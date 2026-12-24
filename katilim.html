@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katılım | Kampüs Atölye Günü</title>
+  <link rel="stylesheet" href="css/stil.css">
+  <script src="javascript/site.js" defer></script>
+</head>
+<body>
+  <header class="kabuk ust">
+    <a class="marka" href="index.html"><span aria-hidden="true">◆</span> Kampüs Atölye Günü</a>
+    <nav aria-label="Ana menü"><a href="index.html">Ana sayfa</a><a href="atolyeler.html">Atölyeler</a><a href="program.html">Program</a><a href="katilim.html" aria-current="page">Katılım</a></nav>
+  </header>
+  <main class="kabuk">
+    <section class="bolum">
+      <h1>Katılım</h1>
+      <p class="aciklama">Örnek form bir katılım özeti üretir. Gerçek kayıt oluşturmaz.</p>
+      <form class="form" id="katilim-formu" novalidate>
+        <label for="rumuz">Rumuz</label>
+        <input id="rumuz" placeholder="Örn. WebGezgini" maxlength="40" required>
+        <label for="oturum">Oturum</label>
+        <select id="oturum" required>
+          <option value="">Oturum seçin</option>
+          <option>İlk Web Sayfam</option>
+          <option>CSS ile Kart Tasarımı</option>
+          <option>JavaScript ile Etkileşim</option>
+        </select>
+        <button class="dugme" id="ozet-dugmesi" type="submit" disabled>Özeti göster</button>
+        <noscript>Özeti oluşturmak için JavaScript’i etkinleştirin.</noscript>
+        <p id="form-sonucu" class="durum" role="status"></p>
+      </form>
+    </section></main>
+  <footer class="kabuk">BSM1015 Web Teknolojileri · Eğitim amaçlı örnek site</footer>
+</body>
+</html>

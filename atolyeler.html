@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atölyeler | Kampüs Atölye Günü</title>
+  <link rel="stylesheet" href="css/stil.css">
+  <script src="javascript/site.js" defer></script>
+</head>
+<body>
+  <header class="kabuk ust">
+    <a class="marka" href="index.html"><span aria-hidden="true">◆</span> Kampüs Atölye Günü</a>
+    <nav aria-label="Ana menü"><a href="index.html">Ana sayfa</a><a href="atolyeler.html" aria-current="page">Atölyeler</a><a href="program.html">Program</a><a href="katilim.html">Katılım</a></nav>
+  </header>
+  <main class="kabuk">
+    <section class="bolum">
+      <h1>Atölyeler</h1>
+      <p class="aciklama">Bir konu seçerek atölye listesini güncelleyebilirsiniz.</p>
+      <label for="konu">Konu</label>
+      <select id="konu">
+        <option value="">Tüm konular</option>
+        <option>HTML</option><option>CSS</option><option>JavaScript</option>
+      </select>
+      <p id="atolye-sayisi" class="durum" role="status"></p>
+      <div id="atolye-listesi" class="kartlar"></div>
+      <noscript>Atölyeleri filtrelemek için JavaScript’i etkinleştirin. Tüm oturumları Program sayfasında görebilirsiniz.</noscript>
+    </section></main>
+  <footer class="kabuk">BSM1015 Web Teknolojileri · Eğitim amaçlı örnek site</footer>
+</body>
+</html>
